@@ -114,7 +114,7 @@ function generalRate(grams) {
     return null;
   }
   if (grams >= 100 && grams <= 199) {
-    return "BAG 33 กล่อง AA-A = 33 // AB-2A-B = 38 //C = 48";
+    return "BAG 33 กล่อง AA-A = 33 // AB-2A = 38 //B = 43 // C = 48";
   }
   if (grams >= 200 && grams <= 299) {
     return "BAG 33 กล่อง AA-A = 33 // AB-2A-B = 38 //C = 48";
