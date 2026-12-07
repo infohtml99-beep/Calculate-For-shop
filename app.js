@@ -53,13 +53,13 @@ function piyapranpriyaRate(grams) {
     return 38;
   }
   if (grams >= 1000 && grams <= 1499) {
-    return "Bag *1*1* = 48 , KEX = 58 ";
+    return "Bag *1*1* = 58 , KEX = 58 ";
   }
   if (grams >= 1500 && grams <= 1999) {
     return "Bag *1*1* = 48 , KEX = 58 ";
   }
   if (grams >= 2000 && grams <= 2499) {
-    return "BAg = 63 & กล่อง D-7 & Dตัด = 73";
+    return "BAg = 68 & กล่อง D-7 & Dตัด = 73";
   }
   if (grams >= 2500 && grams <= 2999) {
     return "BAg = 68 & กล่อง D-7 & Dตัด = 73";
