@@ -26,6 +26,9 @@ function priceForWeight(grams, customerId) {
 
     case "generalBest":
       return generalBestRate(grams);
+    
+    case "NattawatPotha":
+      return NattawatPotha(grams);
 
     default:
       return generalRate(grams);
@@ -299,6 +302,46 @@ function KoyRate(grams) {
     return "DHL ขนาด G  : 78 // ขนาด H = 88";
   }
 }
+function NattawatPotha(grams){
+if (grams < 100 || grams > 100000){
+    return null;
+}
+  if (grams >= 1000 && grams <= 5000){
+    return "คิดราคาทีท ดูเอาเอง";
+  }
+  if (grams >= 10000 && grams <= 12000) {
+    return "KEX = 213";
+  }
+  if (grams >= 12000 && grams <= 13000){
+    return "KEX = 243";
+  }
+  if (grams >= 13000 && grams <= 14000){
+    return "KEX =243";
+  }
+  if (grams >=14000 && grams <= 15000){
+    return "KEX = 243";
+  }
+  if (grams >= 15000 && grams <= 16000){
+    return "KEX = 253";
+  }
+  if (grams >= 16000 && grams <= 17000){
+    return "KEX = 263";
+  }
+  if (grams >= 17000 && grams <= 18000){
+    return "KEX = 263";
+  }
+  if (grams >= 18000 && grams <= 19000){
+    return "KEX = 273";
+  }
+  if (grams >= 19000 && grams <= 20000){
+    return "KEX = 283";
+  }
+  if (grams >= 20000 && grams <= 21000){
+    return "KEX = 293";
+  }
+
+}
+
 function generalBestRate(grams) {
   if (grams < 100 || grams > 10000) {
     return null;
