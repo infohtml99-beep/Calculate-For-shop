@@ -120,13 +120,13 @@ function generalRate(grams) {
     return "BAG 33 กล่อง AA-A = 33 // AB-2A = 38 //B = 43 // C = 48";
   }
   if (grams >= 200 && grams <= 299) {
-    return "BAG 33 กล่อง AA-A = 33 // AB-2A-B = 38 //C = 48";
+    return "BAG 33 กล่อง AA-A = 33 // AB-2A = 38 // B = 48 //C = 48";
   }
   if (grams >= 300 && grams <= 399) {
-    return "✉BAG 33 กล่อง AA-A = 33 // AB-2A-B = 38 //C = 48";
+    return "✉BAG 33 กล่อง AA-A = 33 // AB-2A = 38 // B = 48 //C = 48";
   }
   if (grams >= 400 && grams <= 499) {
-    return "✉BAG 33 กล่อง AA-A = 33 // AB-2A-B = 38 //C = 53 , D = 58";
+    return "✉BAG 33 กล่อง AA-A = 33 // AB-2A = 38 // B = 48  //C = 53 , D = 58";
   }
   if (grams >= 500 && grams <= 999) {
     return "✉BAG 38 กล่อง 📦 B-2B = 48 // C = 53 , D = 58";
